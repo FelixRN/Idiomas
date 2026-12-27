@@ -41,7 +41,7 @@
 -   **Yosh** = Abajo
 -   **Aich** = Aqui
 -   **Acolo** = Allí
--   **Ich tiu** = Lo se
+-   **Ich diu** = Lo se
 -   **Nuch diu** = No lo se
 -   **Io/tu podt** = Yo puedo/Tu puedes
 -   **Io am/tu ai** = Yo tengo/Tu tienes
@@ -53,13 +53,14 @@
 -   **Maplitises** = Me aburro
 -   **Plitisiale** = Aburrido
 -   **Pofte** = Dame
+-   **Shefē** = Jefa
 
 ## Frases
 -   **Aves nevoie de cheva** = ¿Necesitas algo?
--   **Potzed et fatu undre bare** = ¿Puedo preguntarte algo?
+-   **Potzed et fatu undre bare** \ **Pozed te entreb che va** = ¿Puedo preguntarte algo?
 -   **Espune che vreig** = Dime que quieres
--   **Pozed te entreb che va** = 
 -   **Cura setch mase** = Limpia esa mesa 
+
 ## Procunciación
 
 | PALABRA | PRONUNCIACIÓN | SIGNIFICADO |
